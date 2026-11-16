@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bgGrad)"/>
+
+  <!-- Top Navbar -->
+  <rect x="0" y="0" width="1200" height="70" fill="#0f172a" opacity="0.95"/>
+  <line x1="0" y1="70" x2="1200" y2="70" stroke="#334155" stroke-width="1"/>
+  <rect x="50" y="16" width="38" height="38" rx="8" fill="url(#primaryGrad)"/>
+  <path d="M61 35 L67 41 L77 28" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="100" y="41" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="20" font-weight="800">HabitNova</text>
+
+  <!-- Nav Tabs -->
+  <rect x="420" y="16" width="340" height="38" rx="19" fill="#1e293b"/>
+  <text x="452" y="40" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Dashboard</text>
+  <text x="560" y="40" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Habits</text>
+  <rect x="645" y="19" width="105" height="32" rx="16" fill="#0f172a"/>
+  <text x="675" y="40" fill="#818cf8" font-family="system-ui, sans-serif" font-size="13" font-weight="700">History</text>
+
+  <!-- Page Header -->
+  <g transform="translate(50, 95)">
+    <text x="0" y="25" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="24" font-weight="800">Progress &amp; Historical Records</text>
+    <text x="0" y="50" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">Explore your consistency over time, review past days, and inspect daily checkoffs.</text>
+  </g>
+
+  <!-- Calendar Controls Bar -->
+  <g transform="translate(50, 165)">
+    <rect width="1100" height="60" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="25" y="37" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="800">November 2026</text>
+    <!-- Steppers -->
+    <rect x="980" y="15" width="95" height="30" rx="15" fill="#0f172a"/>
+    <text x="1000" y="35" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14" font-weight="700">&lt;</text>
+    <text x="1045" y="35" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14" font-weight="700">&gt;</text>
+  </g>
+
+  <!-- Calendar Layout: Left 7x5 Grid, Right Selected Day Detail Panel -->
+  <g transform="translate(50, 245)">
+    <!-- Left Calendar Month Card -->
+    <rect width="700" height="470" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+
+    <!-- Weekday headers -->
+    <g transform="translate(25, 25)">
+      <text x="35" y="15" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Sun</text>
+      <text x="125" y="15" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Mon</text>
+      <text x="215" y="15" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Tue</text>
+      <text x="305" y="15" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Wed</text>
+      <text x="395" y="15" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Thu</text>
+      <text x="485" y="15" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Fri</text>
+      <text x="575" y="15" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Sat</text>
+    </g>
+
+    <!-- Calendar Cells Grid sample -->
+    <g transform="translate(25, 55)">
+      <!-- Row 1: Nov 1 to 7 -->
+      <rect x="0" y="0" width="85" height="70" rx="8" fill="#0f172a" stroke="#059669" stroke-width="1.5"/>
+      <text x="12" y="24" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="700">1</text>
+      <text x="68" y="24" fill="#34d399" font-family="system-ui, sans-serif" font-size="11" font-weight="700">6/6</text>
+      <rect x="12" y="50" width="60" height="4" rx="2" fill="#10b981"/>
+
+      <rect x="90" y="0" width="85" height="70" rx="8" fill="#0f172a" stroke="#059669" stroke-width="1.5"/>
+      <text x="102" y="24" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="700">2</text>
+      <text x="158" y="24" fill="#34d399" font-family="system-ui, sans-serif" font-size="11" font-weight="700">6/6</text>
+      <rect x="102" y="50" width="60" height="4" rx="2" fill="#10b981"/>
+
+      <rect x="180" y="0" width="85" height="70" rx="8" fill="#0f172a" stroke="#b45309" stroke-width="1.5"/>
+      <text x="192" y="24" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="700">3</text>
+      <text x="248" y="24" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="11" font-weight="700">4/6</text>
+      <rect x="192" y="50" width="40" height="4" rx="2" fill="#f59e0b"/>
+
+      <rect x="270" y="0" width="85" height="70" rx="8" fill="#0f172a" stroke="#059669" stroke-width="1.5"/>
+      <text x="282" y="24" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="700">4</text>
+      <text x="338" y="24" fill="#34d399" font-family="system-ui, sans-serif" font-size="11" font-weight="700">6/6</text>
+      <rect x="282" y="50" width="60" height="4" rx="2" fill="#10b981"/>
+
+      <rect x="360" y="0" width="85" height="70" rx="8" fill="#0f172a" stroke="#059669" stroke-width="1.5"/>
+      <text x="372" y="24" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="700">5</text>
+      <text x="428" y="24" fill="#34d399" font-family="system-ui, sans-serif" font-size="11" font-weight="700">5/6</text>
+      <rect x="372" y="50" width="50" height="4" rx="2" fill="#10b981"/>
+
+      <rect x="450" y="0" width="85" height="70" rx="8" fill="#0f172a" stroke="#059669" stroke-width="1.5"/>
+      <text x="462" y="24" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="700">6</text>
+      <text x="518" y="24" fill="#34d399" font-family="system-ui, sans-serif" font-size="11" font-weight="700">6/6</text>
+      <rect x="462" y="50" width="60" height="4" rx="2" fill="#10b981"/>
+
+      <rect x="540" y="0" width="85" height="70" rx="8" fill="#0f172a" stroke="#059669" stroke-width="1.5"/>
+      <text x="552" y="24" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="700">7</text>
+      <text x="608" y="24" fill="#34d399" font-family="system-ui, sans-serif" font-size="11" font-weight="700">5/6</text>
+      <rect x="552" y="50" width="50" height="4" rx="2" fill="#10b981"/>
+
+      <!-- Selected Day 16 (Highlighted with purple ring) -->
+      <g transform="translate(90, 160)">
+        <rect x="0" y="0" width="85" height="70" rx="8" fill="#1e1b4b" stroke="#6366f1" stroke-width="2.5"/>
+        <text x="12" y="24" fill="#a5b4fc" font-family="system-ui, sans-serif" font-size="14" font-weight="800">16</text>
+        <rect x="45" y="12" width="32" height="14" rx="3" fill="#4f46e5"/>
+        <text x="61" y="23" fill="#ffffff" font-family="system-ui, sans-serif" font-size="8" font-weight="700" text-anchor="middle">TODAY</text>
+        <text x="68" y="44" fill="#34d399" font-family="system-ui, sans-serif" font-size="11" font-weight="700">5/6</text>
+        <rect x="12" y="52" width="50" height="4" rx="2" fill="#10b981"/>
+      </g>
+    </g>
+
+    <!-- Legend -->
+    <g transform="translate(30, 420)">
+      <circle cx="10" cy="10" r="5" fill="#10b981"/>
+      <text x="25" y="14" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">100% Completed</text>
+      <circle cx="160" cy="10" r="5" fill="#f59e0b"/>
+      <text x="175" y="14" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Partially Completed</text>
+      <circle cx="330" cy="10" r="5" fill="#334155"/>
+      <text x="345" y="14" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Incomplete / No Activity</text>
+    </g>
+
+    <!-- Right Selected Day Detail Drilldown Card -->
+    <g transform="translate(730, 0)">
+      <rect width="370" height="470" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <!-- Header -->
+      <text x="25" y="40" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Monday, Nov 16, 2026</text>
+      <rect x="250" y="24" width="95" height="22" rx="11" fill="#064e3b"/>
+      <text x="297" y="39" fill="#34d399" font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle">83% ACHIEVED</text>
+      <text x="25" y="65" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">5 of 6 habits completed</text>
+
+      <line x1="25" y1="85" x2="345" y2="85" stroke="#334155" stroke-width="1"/>
+
+      <!-- Completed Habits List -->
+      <text x="25" y="115" fill="#34d399" font-family="system-ui, sans-serif" font-size="13" font-weight="700">✓ Completed Habits (5)</text>
+
+      <g transform="translate(25, 130)">
+        <rect width="320" height="38" rx="6" fill="#0f172a" stroke="#059669" stroke-width="1"/>
+        <circle cx="20" cy="19" r="4" fill="#10b981"/>
+        <text x="35" y="24" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Morning Workout &amp; Stretch</text>
+      </g>
+
+      <g transform="translate(25, 178)">
+        <rect width="320" height="38" rx="6" fill="#0f172a" stroke="#059669" stroke-width="1"/>
+        <circle cx="20" cy="19" r="4" fill="#3b82f6"/>
+        <text x="35" y="24" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Read 20 Pages</text>
+      </g>
+
+      <g transform="translate(25, 226)">
+        <rect width="320" height="38" rx="6" fill="#0f172a" stroke="#059669" stroke-width="1"/>
+        <circle cx="20" cy="19" r="4" fill="#06b6d4"/>
+        <text x="35" y="24" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Drink 2.5L Water</text>
+      </g>
+
+      <g transform="translate(25, 274)">
+        <rect width="320" height="38" rx="6" fill="#0f172a" stroke="#059669" stroke-width="1"/>
+        <circle cx="20" cy="19" r="4" fill="#8b5cf6"/>
+        <text x="35" y="24" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Deep Work Coding Session</text>
+      </g>
+
+      <!-- Missed/Pending Habits -->
+      <text x="25" y="340" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" font-weight="700">○ Pending or Missed (1)</text>
+      <g transform="translate(25, 355)">
+        <rect width="320" height="38" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+        <circle cx="20" cy="19" r="4" fill="#f59e0b"/>
+        <text x="35" y="24" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Mindfulness Meditation</text>
+      </g>
+    </g>
+  </g>
+</svg>
